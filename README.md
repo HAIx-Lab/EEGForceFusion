@@ -66,7 +66,7 @@ eegforcefusion\Scripts\activate      # Windows
 
 ### 3. Install PyTorch
 
-Install the PyTorch version matching your CUDA toolkit from [pytorch.org](https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376). For example:
+Install the PyTorch version matching your CUDA toolkit from [pytorch.org](https://pytorch.org/get-started/locally/). For example:
 
 ```bash
 # CUDA 12.1
@@ -88,7 +88,7 @@ pip install -r requirements.txt
 
 This project uses the **WAY-EEG-GAL** dataset (Luciw et al., 2014), which is publicly available.
 
-**Download:** [https://zenodo.org/record/989346](https://zenodo.org/record/989346)
+**Download:** [https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376](https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376)
 
 After downloading, organise the files as follows:
 
@@ -147,16 +147,6 @@ python eegforcefusion.py --stage ablation_components  # Stage 13: component abla
 | `--data_dir` | `dataset` | Path to WAY-EEG-GAL dataset directory |
 | `--encoder_epochs` | `100` | CNN-GRU encoder training epochs |
 | `--llm_epochs` | `5` | Causal transformer pre-training epochs (reference config: Tr(5)) |
-
-### On a SLURM cluster
-
-A ready-to-use job script is provided:
-
-```bash
-sbatch run.sh
-```
-
-Configured for 1 V100 GPU, 8 CPU cores, 64 GB RAM, 48-hour wall time. Adjust `--partition` and resource flags for your cluster.
 
 ---
 
@@ -309,6 +299,6 @@ If you use this work, please cite:
 
 ## Acknowledgements
 
-- **Dataset:** Luciw, M. D. et al. (2014). *Multi-channel EEG recordings during 3,936 grasp and lift trials with varying weight and friction.* Scientific Data, 1, 140047. ([link](https://zenodo.org/record/989346))
+- **Dataset:** Luciw, M. D. et al. (2014). *Multi-channel EEG recordings during 3,936 grasp and lift trials with varying weight and friction.* Scientific Data, 1, 140047. ([link](https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376))
 - **HAIx Lab:** Human-AI Interaction Laboratory, IIT Gandhinagar ([haix.iitgn.ac.in](https://haix.iitgn.ac.in))
 - **Funding:** This study was supported by the IIT Gandhinagar startup grant (IP/IITGN/CSE/YM/2324/05) and the IndiaAI Fellowship (PG251215005117).
