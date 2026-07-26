@@ -66,7 +66,7 @@ eegforcefusion\Scripts\activate      # Windows
 
 ### 3. Install PyTorch
 
-Install the PyTorch version matching your CUDA toolkit from [pytorch.org](https://pytorch.org/get-started/locally/). For example:
+Install the PyTorch version matching your CUDA toolkit from [pytorch.org](https://springernature.figshare.com/collections/WAY_EEG_GAL_Multi_channel_EEG_Recordings_During_3_936_Grasp_and_Lift_Trials_with_Varying_Weight_and_Friction/988376). For example:
 
 ```bash
 # CUDA 12.1
