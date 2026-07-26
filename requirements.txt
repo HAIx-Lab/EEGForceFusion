@@ -1,0 +1,10 @@
+# EEGForceFusion — Python dependencies
+# Tested with Python 3.10+, CUDA 11.8/12.1
+
+torch>=2.0.0          # deep learning (GPU recommended; CPU works but is slow)
+numpy>=1.24.0
+scipy>=1.10.0         # .mat file I/O, signal filtering
+scikit-learn>=1.2.0   # R² metric
+matplotlib>=3.7.0     # plot generation
+tqdm>=4.65.0          # progress bars
+mne>=1.4.0            # EEG preprocessing (band-pass, notch, referencing)
